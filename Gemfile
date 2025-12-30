@@ -66,7 +66,7 @@ group :test do
   gem "database_cleaner-active_record"
 end
 group :production do
-  gem "pg", "~> 1.5", group: :production
+  gem "pg", "~> 1.6", group: :production
 end
 
 gem "letter_opener", "~> 1.10", group: :development
